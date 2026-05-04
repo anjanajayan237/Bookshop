@@ -1,0 +1,201 @@
+body {
+    margin: 0;
+    padding: 0;
+
+    background: linear-gradient(270deg, #ff7e5f, #6a11cb, #2575fc, #ff7e5f);
+    background-size: 800% 800%;
+    animation: gradientMove 12s ease infinite;
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    color: white;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1512820790803-83ca734da794') center/cover;
+    height: 200px;
+    color: rgb(220, 72, 72);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-weight: 900;
+    font-size: 3.5rem;
+    color: #b5b9ce;
+    animation: zoomIn 1.5s ease;
+}
+
+@keyframes zoomIn {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.book-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+footer {
+    background: black;
+    color: white;
+    padding: 10px;
+}
+
+.book-img {
+    width: 200px;
+    height: 250px;        /* SAME SIZE for all images */
+    object-fit: cover;    /* crop nicely */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.book-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.book-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.book-card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    width: 460px;    /* fixed width */
+    flex-shrink: 0; /* prevent shrinking/overlap */
+}
+
+.available {
+    color: green;
+    font-weight: bold;
+}
+
+.not-available {
+    color: red;
+    font-weight: bold;
+}
+.image-modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    padding-top: 50px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    display: block;
+    margin: auto;
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 10px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+.card img {
+  display: block;
+  margin: 0 auto;
+}
+
+
+
+.outer-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.book-card1 {
+  border-radius: 10px;
+  overflow: right;
+  transition: 0.3s;
+  width: 250px;    /* fixed width */
+  flex-shrink: 0; /* prevent shrinking/overlap */
+}
+
+.book-card1:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.row1{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 50px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+
+.containe11r {
+    display: flex;
+    justify-content: center;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 900;
+    text-align: center;
+    background: linear-gradient(90deg, #9d9d9d, #ffffff, #c6c9c9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+
+.title::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #ff7e5f;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.title:hover::after {
+    width: 150px;
+}
